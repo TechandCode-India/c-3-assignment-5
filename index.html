@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cohort 3 Assignment 5</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <nav class="nav container">
+            <a class="brand" href="#">LO</a>
+
+            <div class="nav__links">
+                <a class="nav__link" href="#about">ABOUT</a>
+                <a class="nav__link" href="#articles">ARTICLES</a>
+                <a class="nav__btn" href="#subscribe">SUBSCRIBE</a>
+            </div>
+        </nav>
+
+        <div class="hero__content container">
+            <h1 class="hero__title">LOMBOK</h1>
+            <p class="hero__subtitle">HOLISTIC HEALTH &amp; MORE</p>
+            <!-- <span class="line" aria-hidden="true"></span> -->
+        </div>
+    </header>
+
+    <main>
+        <section class="section section--muted" id="articles">
+            <div class="container">
+                <h2 class="section__title">LATEST ARTICLES</h2>
+                <span class="line line--sm" aria-hidden="true"></span>
+
+                <div class="cards">
+                    <article class="card">
+                        <div class="card__media" style="--img:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80');"></div>
+                        <div class="card__body">
+                            <span class="line line--xs" aria-hidden="true"></span>
+                            <h3 class="card__title">How to use mindfulness<br>in your everyday life.</h3>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card__media" style="--img:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80');"></div>
+                        <div class="card__body">
+                            <span class="line line--xs" aria-hidden="true"></span>
+                            <h3 class="card__title">How to use mindfulness<br>in your everyday life.</h3>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card__media" style="--img:url('https://images.unsplash.com/photo-1443890923422-7819ed4101c0?auto=format&fit=crop&w=1200&q=80');"></div>
+                        <div class="card__body">
+                            <span class="line line--xs" aria-hidden="true"></span>
+                            <h3 class="card__title">How to use mindfulness<br>in your everyday life.</h3>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="about">
+                <div class="about__media" role="img" aria-label="Tropical leaves photo"></div>
+                <div class="about__content">
+                    <h2 class="section__title">ABOUT</h2>
+                    <span class="line line--sm" aria-hidden="true"></span>
+                    <p class="about__text">
+                        Holistic health is an approach to healthcare that considers the whole person—body, mind,
+                        spirit, and emotions—in the pursuit of optimal health and wellness. It emphasizes the
+                        interconnectedness of these aspects and seeks to address imbalances or disharmonies that may
+                        arise within them. Holistic health practitioners may include naturopathic doctors, integrative
+                        medicine physicians, holistic nurses, chiropractors, acupuncturists, nutritionists, and various
+                        types of therapists (such as massage therapists, psychotherapists, and energy healers).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--muted" id="subscribe">
+            <div class="container subscribe">
+                <h2 class="section__title">SUBSCRIBE</h2>
+                <p class="subscribe__hint">Sign-Up to our Newsletter</p>
+
+                <form class="subscribe__form" action="#" method="post">
+                    <label class="sr-only" for="email">Email</label>
+                    <input id="email" class="subscribe__input" type="email" placeholder="Your email" autocomplete="email" required>
+                    <button class="subscribe__btn" type="submit">SUBMIT</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__social" aria-label="Social links">
+                <a class="icon" href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                <a class="icon" href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+                <a class="icon" href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                <a class="icon" href="#" aria-label="Pinterest"><i class="ri-pinterest-fill"></i></a>
+            </div>
+
+            <div class="footer__links">
+                <a class="footer__link" href="#about">ABOUT</a>
+                <a class="footer__link" href="#articles">ARTICLES</a>
+                <a class="footer__link" href="#subscribe">SUBSCRIBE</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
